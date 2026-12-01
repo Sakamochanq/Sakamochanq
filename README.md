@@ -13,7 +13,7 @@
 
 **<p align="center">[Sakamochanq.github.io](https://sakamochanq.github.io/)</p>**
 
- **<p align="center">I listen to music in my spare time. 🐲</p>**
+ **<p align="center">I am fond of Phoebe Chupi. (˘⌣˘)</p>**
 
 
 
